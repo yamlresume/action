@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.20.0](https://github.com/yamlresume/action/compare/v0.18.2...v0.20.0) (2026-12-05)
+
+
+### Features
+
+* bump yamlresume from v0.18.2 to v0.20.0 ([268b081](https://github.com/yamlresume/action/commit/268b081e6c3bc7296a93a61f5037707d739cda93))
+
 ## [0.18.2](https://github.com/yamlresume/action/compare/v0.18.1...v0.18.2) (2026-12-05)
 
 
